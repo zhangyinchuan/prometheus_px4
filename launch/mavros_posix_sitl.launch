@@ -5,15 +5,15 @@
     <!-- vehicle pose -->
     <arg name="x" default="0"/>
     <arg name="y" default="0"/>
-    <arg name="z" default="0"/>
+    <arg name="z" default="0.15"/>
     <arg name="R" default="0"/>
     <arg name="P" default="0"/>
     <arg name="Y" default="0"/>
     <!-- vehicle model and world -->
-    <arg name="est" default="ekf2"/>
+    <arg name="est" default="ekf2_vision"/>
     <arg name="vehicle" default="p230"/>
     <arg name="world" default="$(find mavlink_sitl_gazebo)/worlds/empty.world"/>
-    <arg name="sdf" default="$(find mavlink_sitl_gazebo)/models/$(arg vehicle)/$(arg vehicle).sdf"/>
+    <arg name="sdf" default="$(find prometheus_gazebo)/gazebo_models/uav_models/p230/p230.sdf"/>
 
     <!-- gazebo configs -->
     <arg name="gui" default="true"/>
@@ -47,8 +47,8 @@
     <!-- MAVROS -->
     <include file="$(find mavros)/launch/px4.launch">
         <!-- GCS link is provided by SITL -->
-        <arg name="gcs_url" value=""/>
+        <!-- <arg name="gcs_url" value=""/>
         <arg name="fcu_url" value="$(arg fcu_url)"/>
-        <arg name="respawn_mavros" value="$(arg respawn_mavros)"/>
+        <arg name="respawn_mavros" value="$(arg respawn_mavros)"/> -->
     </include>
 </launch>

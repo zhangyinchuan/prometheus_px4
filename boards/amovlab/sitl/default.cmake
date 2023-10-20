@@ -21,7 +21,7 @@ px4_add_board(
 		pwm_out_sim
 		rpm/rpm_simulator
 		#telemetry # all available telemetry drivers
-		tone_alarm
+		#tone_alarm
 		#uavcan
 	MODULES
 		airship_att_control

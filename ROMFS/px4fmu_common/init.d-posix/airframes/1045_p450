@@ -35,7 +35,7 @@ param set-default COM_ARM_WO_GPS 0
 #电池故障保护模式
 param set-default COM_LOW_BAT_ACT 3
 #触发机载计算机控制信号丢失操作时间阈值
-param set-default COM_OF_LOSS_T 0
+param set-default COM_OF_LOSS_T 1
 #设置机载计算机控制信号丢失故障保护模式
 param set-default COM_OBL_ACT 0
 #机载计算机连接丢失超时，发出连接丢失警告
