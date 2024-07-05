@@ -10,10 +10,10 @@
     <arg name="P" default="0"/>
     <arg name="Y" default="0"/>
     <!-- vehicle model and world -->
-    <arg name="est" default="ekf2_vision"/>
-    <arg name="vehicle" default="p230"/>
-    <arg name="world" default="$(find mavlink_sitl_gazebo)/worlds/empty.world"/>
-    <arg name="sdf" default="$(find prometheus_gazebo)/gazebo_models/uav_models/p230/p230.sdf"/>
+    <arg name="est" default="ekf2"/>
+    <arg name="vehicle" default="iris_mid360"/>
+    <arg name="world" default="$(find prometheus_gazebo)/gazebo_worlds/planning_worlds/planning_easy.world"/>
+    <arg name="sdf" default="$(find mavlink_sitl_gazebo)/models/$(arg vehicle)/$(arg vehicle).sdf"/>
 
     <!-- gazebo configs -->
     <arg name="gui" default="true"/>
@@ -51,4 +51,6 @@
         <arg name="fcu_url" value="$(arg fcu_url)"/>
         <arg name="respawn_mavros" value="$(arg respawn_mavros)"/> -->
     </include>
+    <!-- This node launches rviz -->
+	<node name="rviz" pkg="rviz" type="rviz" args="-d $(find px4)/launch/mid360.rviz" />
 </launch>

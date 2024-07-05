@@ -95,13 +95,13 @@ param set-default MPC_Z_VEL_D_ACC 0.0
 
 ### 水平位置控制参数
 #水平位置误差的比例增益
-param set-default MPC_XY_P 0.95
+param set-default MPC_XY_P 0.65
 #水平速度误差的比例增益
-param set-default MPC_XY_VEL_P_ACC 1.8
+param set-default MPC_XY_VEL_P_ACC 5.0
 #水平速度误差的积分增益
-param set-default MPC_XY_VEL_I_ACC 0.4
+param set-default MPC_XY_VEL_I_ACC 4.8
 #水平速度误差的微分增益
-param set-default MPC_XY_VEL_D_ACC 0.2
+param set-default MPC_XY_VEL_D_ACC 0.25
 
 ####################### 位置控制限制参数 #######################
 
@@ -129,9 +129,9 @@ param set-default MPC_LAND_RC_HELP 0
 ####################### 角度控制参数 #######################
 
 #横滚角度控制的比例增益
-param set-default MC_ROLL_P 4.0
+param set-default MC_ROLL_P 14.0
 #俯仰角度控制的比例增益
-param set-default MC_PITCH_P 4.0
+param set-default MC_PITCH_P 14.0
 #偏航角度控制的比例增益
 param set-default MC_YAW_P 2.4
 
@@ -150,13 +150,13 @@ param set-default MC_YAWRATE_MAX 200
 #横滚角速度的比例增益
 param set-default MC_ROLLRATE_P 0.150
 #横滚角速度的积分增益
-param set-default MC_ROLLRATE_I 0.1
+param set-default MC_ROLLRATE_I 0.175
 #横滚角速度的微分增益
-param set-default MC_ROLLRATE_D 0.0004
+param set-default MC_ROLLRATE_D 0.001
 #横滚加速度的前馈
 param set-default MC_ROLLRATE_FF 0.0
 #横滚角速度控制器增益，控制器的全局增益
-param set-default MC_ROLLRATE_K 0.3
+param set-default MC_ROLLRATE_K 0.6
 
 ### 俯仰
 #俯仰角速度的比例增益
@@ -164,11 +164,11 @@ param set-default MC_PITCHRATE_P 0.150
 #俯仰角速度的积分增益
 param set-default MC_PITCHRATE_I 0.150
 #俯仰角速度的微分增益
-param set-default MC_PITCHRATE_D 0.002
+param set-default MC_PITCHRATE_D 0.0012
 #俯仰角速度前馈
 param set-default MC_PITCHRATE_FF 0.0
 #俯仰角速度控制器增益，控制器的全局增益
-param set-default MC_PITCHRATE_K 0.4
+param set-default MC_PITCHRATE_K 0.85
 
 ### 偏航
 #偏航角速度的比例增益
